@@ -3086,3 +3086,449 @@ body::after {
 .current-role .experience-card h4 {
   color: #c4b5fd;
 }
+
+/* ========================================
+   22. INITIATIVES & IMPACT
+======================================== */
+
+.initiatives-section {
+  position: relative;
+  padding: 110px 0;
+  overflow: hidden;
+}
+
+.initiatives-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+/* Section heading */
+
+.initiatives-heading {
+  max-width: 680px;
+  margin-bottom: 48px;
+}
+
+.initiatives-heading .section-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+}
+
+.initiatives-heading h2 {
+  margin: 0 0 14px;
+  color: var(--foreground);
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+}
+
+.initiatives-heading h2 span {
+  color: var(--primary);
+}
+
+.initiatives-heading p {
+  max-width: 550px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Main two-column layout */
+
+.initiatives-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.8fr);
+  gap: 38px;
+  align-items: start;
+}
+
+/* Left content */
+
+.initiatives-content {
+  display: flex;
+  flex-direction: column;
+  gap: 27px;
+}
+
+/* Featured technology initiative */
+
+.featured-initiative {
+  display: flex;
+  align-items: flex-start;
+  gap: 17px;
+  padding: 23px;
+  background: linear-gradient(
+    125deg,
+    rgba(77, 51, 133, 0.28),
+    rgba(24, 19, 46, 0.85)
+  );
+  border: 1px solid rgba(167, 139, 250, 0.38);
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(100, 65, 180, 0.07);
+}
+
+.featured-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 43px;
+  height: 43px;
+  color: var(--primary);
+  background: rgba(139, 92, 246, 0.15);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 11px;
+}
+
+.featured-label {
+  color: var(--primary);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+}
+
+.featured-initiative h3 {
+  margin: 9px 0;
+  color: var(--foreground);
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.featured-initiative p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.initiative-source {
+  display: inline-block;
+  margin-top: 12px;
+  color: #c4b5fd;
+  font-size: 10px;
+}
+
+/* Initiative categories */
+
+.initiative-groups {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px 24px;
+}
+
+.initiative-group {
+  padding: 19px 18px;
+  background: rgba(23, 19, 43, 0.48);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition:
+    border-color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.initiative-group:hover {
+  border-color: rgba(167, 139, 250, 0.4);
+  background: rgba(34, 27, 61, 0.62);
+  transform: translateY(-3px);
+}
+
+.initiative-group-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 15px;
+}
+
+.initiative-group-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 35px;
+  height: 35px;
+  color: var(--primary);
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(167, 139, 250, 0.18);
+  border-radius: 9px;
+}
+
+.initiative-group-heading h3 {
+  margin: 0;
+  color: var(--foreground);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.initiative-group ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.initiative-group li {
+  position: relative;
+  padding-left: 14px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.65;
+}
+
+.initiative-group li::before {
+  content: "";
+  position: absolute;
+  top: 7px;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+/* Right-side photographs */
+
+.initiatives-visuals {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.initiative-photo {
+  position: relative;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  isolation: isolate;
+  background: #171329;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.initiative-photo-main {
+  height: 260px;
+}
+
+.initiative-photo-secondary {
+  height: 220px;
+}
+
+.initiative-photo img {
+  z-index: -1;
+  object-fit: cover;
+  filter: brightness(0.78) saturate(0.78);
+  transition:
+    transform 0.6s ease,
+    filter 0.5s ease;
+}
+
+.initiative-photo:hover img {
+  transform: scale(1.045);
+  filter: brightness(0.9) saturate(0.9);
+}
+
+.initiative-photo-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(10, 8, 24, 0.02) 35%,
+    rgba(10, 8, 24, 0.45) 65%,
+    rgba(10, 8, 24, 0.94) 100%
+  );
+  pointer-events: none;
+}
+
+.initiative-photo figcaption {
+  position: absolute;
+  z-index: 1;
+  right: 18px;
+  bottom: 17px;
+  left: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.initiative-photo figcaption span {
+  color: #c4b5fd;
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 1.4px;
+}
+
+/* Strategic contributions panel */
+
+.contributions-panel {
+  margin-top: 38px;
+  padding: 29px;
+  background: linear-gradient(
+    120deg,
+    rgba(38, 29, 68, 0.75),
+    rgba(18, 15, 36, 0.9)
+  );
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.contributions-heading {
+  margin-bottom: 24px;
+}
+
+.contributions-heading > span {
+  color: var(--primary);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.contributions-heading h3 {
+  margin: 9px 0 0;
+  color: var(--foreground);
+  font-size: 21px;
+  font-weight: 600;
+}
+
+.contributions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.contribution-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.contribution-item > svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--primary);
+}
+
+.contribution-item h4 {
+  margin: 0 0 6px;
+  color: var(--foreground);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.contribution-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Tablet */
+
+@media (max-width: 900px) {
+  .initiatives-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .initiatives-visuals {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .initiative-photo-main,
+  .initiative-photo-secondary {
+    height: 220px;
+  }
+
+  .contributions-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+  .initiatives-section {
+    padding: 75px 0;
+  }
+
+  .initiatives-container {
+    width: 88%;
+  }
+
+  .initiatives-heading {
+    margin-bottom: 32px;
+  }
+
+  .initiative-groups {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .initiatives-visuals {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .initiative-photo-main,
+  .initiative-photo-secondary {
+    height: 215px;
+  }
+
+  .featured-initiative {
+    padding: 19px;
+    gap: 13px;
+  }
+
+  .featured-initiative h3 {
+    font-size: 16px;
+  }
+
+  .contributions-panel {
+    padding: 22px 19px;
+  }
+
+  .contributions-grid {
+    grid-template-columns: 1fr;
+    gap: 19px;
+  }
+
+  .contributions-heading h3 {
+    font-size: 18px;
+  }
+}
+
+/* Refine second initiative photograph */
+.initiative-photo-secondary img {
+  object-position: center 15%;
+}
+
+/* Improve initiative category grid balance */
+
+.initiative-group:last-child {
+  grid-column: 1 / -1;
+}
+
+.initiative-group:last-child ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 25px;
+}
+
+@media (max-width: 600px) {
+  .initiative-group:last-child ul {
+    grid-template-columns: 1fr;
+  }
+}
