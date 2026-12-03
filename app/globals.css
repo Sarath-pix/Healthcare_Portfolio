@@ -2606,3 +2606,205 @@ body::after {
   filter: brightness(0.92) saturate(0.92) contrast(1.05)
     drop-shadow(0 12px 22px rgba(115, 75, 220, 0.2));
 }
+
+/* ========================================
+   20. EXPERTISE SECTION
+======================================== */
+
+.expertise-section {
+  position: relative;
+  padding: 110px 0;
+  overflow: hidden;
+}
+
+.expertise-container {
+  width: min(1100px, 90%);
+  margin: 0 auto;
+}
+
+/* Section heading */
+
+.expertise-heading {
+  max-width: 650px;
+  margin-bottom: 42px;
+}
+
+.expertise-heading .section-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--primary);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.expertise-heading h2 {
+  margin: 0 0 14px;
+  font-size: clamp(30px, 4vw, 44px);
+  line-height: 1.15;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  color: var(--foreground);
+}
+
+.expertise-heading h2 span {
+  color: var(--primary);
+}
+
+.expertise-heading > p {
+  margin: 0;
+  max-width: 520px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* Expertise cards grid */
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+/* Individual card */
+
+.expertise-card {
+  position: relative;
+  isolation: isolate;
+  min-height: 190px;
+  padding: 25px;
+  overflow: hidden;
+
+  background: linear-gradient(
+    145deg,
+    rgba(34, 27, 61, 0.72),
+    rgba(17, 15, 35, 0.9)
+  );
+
+  border: 1px solid var(--border);
+  border-radius: 13px;
+
+  transition:
+    transform 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.expertise-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(167, 139, 250, 0.5);
+  box-shadow: 0 12px 35px rgba(117, 75, 220, 0.12);
+}
+
+/* Icon container */
+
+.expertise-icon {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 43px;
+  height: 43px;
+  margin-bottom: 22px;
+
+  color: var(--primary);
+  background: rgba(139, 92, 246, 0.13);
+  border: 1px solid rgba(167, 139, 250, 0.2);
+  border-radius: 11px;
+
+  transition:
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.expertise-card:hover .expertise-icon {
+  background: rgba(139, 92, 246, 0.22);
+  transform: scale(1.06);
+}
+
+/* Card text */
+
+.expertise-card h3 {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 10px;
+
+  color: var(--foreground);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.expertise-card p {
+  position: relative;
+  z-index: 1;
+  margin: 0;
+
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* Subtle background glow */
+
+.expertise-card-glow {
+  position: absolute;
+  z-index: 0;
+  right: -45px;
+  bottom: -65px;
+
+  width: 140px;
+  height: 140px;
+
+  background: rgba(124, 82, 220, 0.12);
+  filter: blur(55px);
+  border-radius: 50%;
+
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.expertise-card:hover .expertise-card-glow {
+  opacity: 1;
+}
+
+/* Responsive layout */
+
+@media (max-width: 900px) {
+  .expertise-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .expertise-section {
+    padding: 85px 0;
+  }
+}
+
+@media (max-width: 560px) {
+  .expertise-section {
+    padding: 70px 0;
+  }
+
+  .expertise-container {
+    width: 88%;
+  }
+
+  .expertise-heading {
+    margin-bottom: 30px;
+  }
+
+  .expertise-grid {
+    grid-template-columns: 1fr;
+    gap: 13px;
+  }
+
+  .expertise-card {
+    min-height: auto;
+    padding: 22px;
+  }
+}
