@@ -5,6 +5,7 @@ import About from "@/components/sections/About";
 import Expertise from "@/components/sections/Expertise";
 import Experience from "@/components/sections/Experience";
 import Initiatives from "@/components/sections/Initiatives";
+import Recognition from "@/components/sections/Recognition";
 
 export default function Home() {
   return (
@@ -20,6 +21,8 @@ export default function Home() {
       <Experience />
 
       <Initiatives />
+
+      <Recognition />
 
       {/* Upcoming sections */}
     </main>
