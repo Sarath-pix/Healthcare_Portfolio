@@ -42,7 +42,7 @@ export default function Footer() {
         </div>
 
         <div className="footer-bottom">
-          <p>© {new Date().getFullYear()} Venkatesan Mahalingam. All rights reserved.</p>
+          <p>© 2026 Venkatesan Mahalingam. All rights reserved.</p>
 
           <a href="#top" className="back-to-top">
             Back to top <ArrowUp size={15} />
