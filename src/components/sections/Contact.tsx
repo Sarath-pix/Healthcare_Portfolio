@@ -15,8 +15,8 @@ const contactDetails = [
   },
   {
     label: "PHONE",
-    value: "+91 98420 27094",
-    href: "tel:+919842027094",
+    value: "+91 98420 27596",
+    href: "tel:+919842027596",
     icon: Phone,
   },
   {
