@@ -77,7 +77,7 @@ export default function Recognition() {
             <h3>Limca Book of Records</h3>
 
             <p>
-              A distinguished milestone in Venkatesan's professional
+              A distinguished milestone in Venkatesan&apos;s professional
               journey, recognised through the Limca Book of Records.
               This achievement stands as an important highlight
               among his professional accomplishments.

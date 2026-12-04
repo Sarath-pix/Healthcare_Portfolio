@@ -6,6 +6,9 @@ import Expertise from "@/components/sections/Expertise";
 import Experience from "@/components/sections/Experience";
 import Initiatives from "@/components/sections/Initiatives";
 import Recognition from "@/components/sections/Recognition";
+import Contact from "@/components/sections/Contact";
+import Gallery from "@/components/sections/Gallery";
+import Footer from "@/components/layout/Footer";
 
 export default function Home() {
   return (
@@ -23,6 +26,12 @@ export default function Home() {
       <Initiatives />
 
       <Recognition />
+
+      <Contact />
+
+      <Gallery />
+
+      <Footer />
 
       {/* Upcoming sections */}
     </main>

@@ -76,8 +76,8 @@ export default function Hero() {
           {/* ACTION BUTTONS */}
 
           <div className="hero-actions">
-            <a href="#experience" className="btn-primary">
-              Explore My Journey
+            <a href="#gallery" className="btn-primary">
+              A look back at the Journey
               <ArrowUpRight size={17} />
             </a>
 
@@ -145,7 +145,6 @@ export default function Hero() {
                     Healthcare Marketing Leader
                   </strong>
                 </div>
-
 
               </div>
 
